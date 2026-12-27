@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>烛语 · 游戏演示</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body class="player">
+<nav><a class="logo" href="../"><i aria-hidden="true" class="mark"></i>游戏作品集</a><a href="../">全部作品</a></nav>
+<main>
+<div class="head"><h1>烛语<small>Zhu Yu</small></h1><span>实机演示 · 无声 · 00:45</span></div>
+<video controls playsinline preload="metadata" poster="cover.jpg" src="demo.mp4" aria-label="《烛语》演示视频"><a href="demo.mp4">打开 MP4</a></video>
+<p class="intro">在这款类肉鸽卡牌游戏中，出牌会推进时间，燃烧手牌可以换取能量。选择目标后，按配方打出卡牌，触发火纹组合。</p>
+<div class="actions">
+<a class="primary" href="https://bluedemon66.github.io/zhu-yu/">网页试玩 ↗</a>
+<a id="jump" href="demo.mp4#t=18">查看火纹配方</a>
+<a href="demo.mp4" download="zhu-yu.mp4">下载 MP4 ↓</a>
+</div>
+<script>
+const video = document.querySelector('video')
+document.getElementById('jump').addEventListener('click', e => {
+  e.preventDefault()
+  video.currentTime = 18
+  video.play().catch(() => video.focus())
+})
+</script>
+</main>
+<footer><a href="https://github.com/bluedemon66/demo">bluedemon66 / demo ↗</a><a href="../">返回作品集</a></footer>
+</body>
+</html>
