@@ -14,6 +14,6 @@
 
 在这款 2.5D 模拟经营游戏中，玩家移动灯光、安排种植位置，借助植物之间的传光机制，在限时内积累生机值。
 
-[观看演示（02:00）](https://bluedemon66.github.io/demo/turnlight/) · [查看游戏源码](https://github.com/bluedemon66/turnlight) · [下载 MP4](https://bluedemon66.github.io/demo/turnlight/demo.mp4)
+[观看终稿（02:00）](https://bluedemon66.github.io/demo/turnlight/) · [查看游戏源码](https://github.com/bluedemon66/turnlight) · [下载播放版](https://bluedemon66.github.io/demo/turnlight/final.mp4) · [下载原片（HEVC）](https://bluedemon66.github.io/demo/turnlight/turnlight-original.mp4)
 
 [![一束光线](./turnlight/cover.jpg)](https://bluedemon66.github.io/demo/turnlight/)
